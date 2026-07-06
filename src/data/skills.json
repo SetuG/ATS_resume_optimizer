@@ -1,0 +1,9 @@
+{
+  "skills": [
+    "JavaScript", "TypeScript", "Python", "Java", "C++", "C#", "Ruby", "PHP", "Go", "Rust",
+    "Swift", "Kotlin", "HTML", "CSS", "React", "Angular", "Vue", "Node.js", "Express", "NestJS",
+    "Django", "Flask", "FastAPI", "Spring Boot", "SQL", "MySQL", "PostgreSQL", "MongoDB", "Redis",
+    "Docker", "Kubernetes", "AWS", "Azure", "GCP", "CI/CD", "Git", "Machine Learning", "Data Science",
+    "Pandas", "NumPy", "TensorFlow", "PyTorch", "GraphQL", "REST API", "Microservices"
+  ]
+}
